@@ -37,7 +37,8 @@ SQL-for-Data-Analytics/
 │   └── Day_02_WHERE_and_Operators.sql
 │
 ├── 02_Filtering_and_Sorting/
-│   └── Day_03_AND_OR_NOT.sql
+│   ├── Day_03_AND_OR_NOT.sql
+│   └── Day_04_LIKE_IN_BETWEEN.sql
 │
 ├── 03_Aggregation/
 │
@@ -61,7 +62,7 @@ SQL-for-Data-Analytics/
 | Day 01 | SELECT and DISTINCT | ✔ Completed |
 | Day 02 | WHERE and Operators | ✔ Completed |
 | Day 03 | AND, OR and NOT | ✔ Completed |
-| Day 04 | LIKE, IN and BETWEEN | Planned |
+| Day 04 | LIKE, IN and BETWEEN | ✔ Completed |
 | Day 05 | ORDER BY and LIMIT | Planned |
 | Day 06 | Aggregate Functions | Planned |
 | Day 07 | GROUP BY and HAVING | Planned |
