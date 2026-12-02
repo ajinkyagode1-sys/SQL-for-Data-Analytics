@@ -42,6 +42,7 @@ SQL-for-Data-Analytics/
 │   └── Day_05_ORDER_BY_and_LIMIT.sql
 │
 ├── 03_Aggregation/
+│   └── Day_06_Aggregate_Functions.sql
 │
 ├── 04_Joins/
 │
@@ -65,7 +66,7 @@ SQL-for-Data-Analytics/
 | Day 03 | AND, OR and NOT | ✔ Completed |
 | Day 04 | LIKE, IN and BETWEEN | ✔ Completed |
 | Day 05 | ORDER BY and LIMIT | ✔ Completed |
-| Day 06 | Aggregate Functions | Planned |
+| Day 06 | Aggregate Functions | ✔ Completed |
 | Day 07 | GROUP BY and HAVING | Planned |
 | Day 08 | INNER, LEFT, RIGHT and CROSS JOIN | Planned |
 | Day 09 | SELF JOIN | Planned |
