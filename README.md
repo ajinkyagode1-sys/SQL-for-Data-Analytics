@@ -42,7 +42,8 @@ SQL-for-Data-Analytics/
 │   └── Day_07_GROUP_BY_and_HAVING.sql
 │
 ├── 04_Joins/
-│   └── Day_08_SQL_Joins.sql
+│   ├── Day_08_SQL_Joins.sql
+│   └── Day_09_SELF_JOIN.sql
 │
 ├── 05_Subqueries_and_CTEs/
 │
@@ -67,7 +68,7 @@ SQL-for-Data-Analytics/
 | Day 6 | Aggregate Functions | ✔ Completed |
 | Day 7 | GROUP BY and HAVING | ✔ Completed |
 | Day 8 | INNER, LEFT, RIGHT and CROSS JOIN | ✔ Completed |
-| Day 9 | SELF JOIN | Planned |
+| Day 9 | SELF JOIN | ✔ Completed |
 | Day 10 | Subqueries, EXISTS and NOT EXISTS | Planned |
 | Day 11 | Common Table Expressions (CTEs) | Planned |
 | Day 12 | CASE and Conditional Logic | Planned |
@@ -105,6 +106,7 @@ SQL-for-Data-Analytics/
 - LEFT JOIN
 - RIGHT JOIN
 - CROSS JOIN
+- SELF JOIN
 
 ## Practical Applications
 
