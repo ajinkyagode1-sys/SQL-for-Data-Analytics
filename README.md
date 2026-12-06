@@ -14,6 +14,7 @@ The goal is to develop strong SQL skills for Data Analyst roles and build confid
 - Retrieve and filter data using SQL queries.
 - Perform aggregations and summarize business data.
 - Combine data from multiple tables using JOINs.
+- Use subqueries and nested SQL logic to solve business problems.
 - Solve real-world Data Analytics problems.
 - Prepare for SQL interviews and practical assessments.
 
@@ -46,6 +47,7 @@ SQL-for-Data-Analytics/
 │   └── Day_09_SELF_JOIN.sql
 │
 ├── 05_Subqueries_and_CTEs/
+│   └── Day_10_Subqueries_EXISTS_NOT_EXISTS.sql
 │
 ├── 06_Advanced_SQL/
 │
@@ -69,7 +71,7 @@ SQL-for-Data-Analytics/
 | Day 7 | GROUP BY and HAVING | ✔ Completed |
 | Day 8 | INNER, LEFT, RIGHT and CROSS JOIN | ✔ Completed |
 | Day 9 | SELF JOIN | ✔ Completed |
-| Day 10 | Subqueries, EXISTS and NOT EXISTS | Planned |
+| Day 10 | Subqueries, EXISTS and NOT EXISTS | ✔ Completed |
 | Day 11 | Common Table Expressions (CTEs) | Planned |
 | Day 12 | CASE and Conditional Logic | Planned |
 | Day 13 | Window Functions | Planned |
@@ -108,6 +110,14 @@ SQL-for-Data-Analytics/
 - CROSS JOIN
 - SELF JOIN
 
+### Subqueries
+- Scalar Subqueries
+- Multi-row Subqueries
+- Correlated Subqueries
+- IN and NOT IN
+- EXISTS
+- NOT EXISTS
+
 ## Practical Applications
 
 SQL is used to solve practical business problems such as:
@@ -118,6 +128,7 @@ SQL is used to solve practical business problems such as:
 - Sales and revenue analysis
 - Business performance reporting
 - Data extraction and transformation
+- Identifying missing and unmatched records
 
 ## Learning Approach
 
