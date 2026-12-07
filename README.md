@@ -15,6 +15,7 @@ The goal is to develop strong SQL skills for Data Analyst roles and build confid
 - Perform aggregations and summarize business data.
 - Combine data from multiple tables using JOINs.
 - Use subqueries and nested SQL logic to solve business problems.
+- Use CTEs to write readable and structured SQL queries.
 - Solve real-world Data Analytics problems.
 - Prepare for SQL interviews and practical assessments.
 
@@ -47,7 +48,8 @@ SQL-for-Data-Analytics/
 │   └── Day_09_SELF_JOIN.sql
 │
 ├── 05_Subqueries_and_CTEs/
-│   └── Day_10_Subqueries_EXISTS_NOT_EXISTS.sql
+│   ├── Day_10_Subqueries_EXISTS_NOT_EXISTS.sql
+│   └── Day_11_COMMON_TABLE_EXPRESSIONS.sql
 │
 ├── 06_Advanced_SQL/
 │
@@ -60,33 +62,35 @@ SQL-for-Data-Analytics/
 
 ## Learning Roadmap & Progress
 
-| Day | Topic | Status |
-|---|---|---|
-| Day 1 | SELECT and DISTINCT | ✔ Completed |
-| Day 2 | WHERE and Operators | ✔ Completed |
-| Day 3 | AND, OR and NOT | ✔ Completed |
-| Day 4 | LIKE, IN and BETWEEN | ✔ Completed |
-| Day 5 | ORDER BY and LIMIT | ✔ Completed |
-| Day 6 | Aggregate Functions | ✔ Completed |
-| Day 7 | GROUP BY and HAVING | ✔ Completed |
-| Day 8 | INNER, LEFT, RIGHT and CROSS JOIN | ✔ Completed |
-| Day 9 | SELF JOIN | ✔ Completed |
-| Day 10 | Subqueries, EXISTS and NOT EXISTS | ✔ Completed |
-| Day 11 | Common Table Expressions (CTEs) | Planned |
-| Day 12 | CASE and Conditional Logic | Planned |
-| Day 13 | Window Functions | Planned |
-| Day 14 | Date Functions, NULL Handling, UNION and Views | Planned |
-| Day 15 | Indexes, Transactions and SQL Revision | Planned |
+| Day    | Topic                                          | Status      |
+| ------ | ---------------------------------------------- | ----------- |
+| Day 1  | SELECT and DISTINCT                            | ✔ Completed |
+| Day 2  | WHERE and Operators                            | ✔ Completed |
+| Day 3  | AND, OR and NOT                                | ✔ Completed |
+| Day 4  | LIKE, IN and BETWEEN                           | ✔ Completed |
+| Day 5  | ORDER BY and LIMIT                             | ✔ Completed |
+| Day 6  | Aggregate Functions                            | ✔ Completed |
+| Day 7  | GROUP BY and HAVING                            | ✔ Completed |
+| Day 8  | INNER, LEFT, RIGHT and CROSS JOIN              | ✔ Completed |
+| Day 9  | SELF JOIN                                      | ✔ Completed |
+| Day 10 | Subqueries, EXISTS and NOT EXISTS              | ✔ Completed |
+| Day 11 | Common Table Expressions (CTEs)                | ✔ Completed |
+| Day 12 | CASE and Conditional Logic                     | Planned     |
+| Day 13 | Window Functions                               | Planned     |
+| Day 14 | Date Functions, NULL Handling, UNION and Views | Planned     |
+| Day 15 | Indexes, Transactions and SQL Revision         | Planned     |
 
 ## Topics Covered
 
 ### SQL Basics
+
 - SELECT
 - DISTINCT
 - WHERE
 - Comparison Operators
 
 ### Filtering and Sorting
+
 - AND, OR, NOT
 - LIKE and NOT LIKE
 - IN and NOT IN
@@ -95,6 +99,7 @@ SQL-for-Data-Analytics/
 - LIMIT and OFFSET
 
 ### Aggregation
+
 - COUNT()
 - SUM()
 - AVG()
@@ -104,6 +109,7 @@ SQL-for-Data-Analytics/
 - HAVING
 
 ### Joins
+
 - INNER JOIN
 - LEFT JOIN
 - RIGHT JOIN
@@ -111,12 +117,22 @@ SQL-for-Data-Analytics/
 - SELF JOIN
 
 ### Subqueries
+
 - Scalar Subqueries
 - Multi-row Subqueries
 - Correlated Subqueries
 - IN and NOT IN
 - EXISTS
 - NOT EXISTS
+
+### Common Table Expressions (CTEs)
+
+- Basic CTEs
+- CTEs with Aggregate Functions
+- Multiple CTEs
+- CTE Chaining
+- CTEs with JOINs
+- Practical Business Queries using CTEs
 
 ## Practical Applications
 
@@ -129,6 +145,7 @@ SQL is used to solve practical business problems such as:
 - Business performance reporting
 - Data extraction and transformation
 - Identifying missing and unmatched records
+- Simplifying complex analytical queries
 
 ## Learning Approach
 
