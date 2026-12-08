@@ -2,28 +2,25 @@
 
 ## About This Repository
 
-This repository contains my practical learning journey in **SQL for Data Analytics**, using MySQL.
+This repository documents my SQL learning journey focused on **Data Analytics using MySQL**.
 
-It covers SQL fundamentals, filtering, aggregation, joins, subqueries, CTEs, advanced SQL concepts, and real-world Data Analytics problems.
-
-The goal is to develop strong SQL skills for Data Analyst roles and build confidence in solving business problems using SQL.
+It includes SQL concepts, practical query examples, and real-world business problems to strengthen my SQL skills for Data Analyst roles.
 
 ## Learning Objectives
 
-- Understand SQL fundamentals and relational databases.
-- Retrieve and filter data using SQL queries.
-- Perform aggregations and summarize business data.
-- Combine data from multiple tables using JOINs.
-- Use subqueries and nested SQL logic to solve business problems.
-- Use CTEs to write readable and structured SQL queries.
-- Solve real-world Data Analytics problems.
-- Prepare for SQL interviews and practical assessments.
+- Build strong SQL fundamentals.
+- Learn to filter, sort, and analyze data.
+- Perform aggregations and work with multiple tables.
+- Understand subqueries, CTEs, and advanced SQL concepts.
+- Solve practical business problems using SQL.
+- Prepare for SQL interviews for Data Analyst roles.
 
 ## Tools & Technologies
 
-- MySQL
-- MySQL Workbench
-- GitHub
+- **Database:** MySQL
+- **IDE:** MySQL Workbench
+- **Version Control:** GitHub
+- **Language:** SQL
 
 ## Repository Structure
 
@@ -52,6 +49,7 @@ SQL-for-Data-Analytics/
 │   └── Day_11_COMMON_TABLE_EXPRESSIONS.sql
 │
 ├── 06_Advanced_SQL/
+│   └── Day_12_CASE_and_Conditional_Logic.sql
 │
 ├── 07_Interview_Practice/
 │
@@ -62,35 +60,33 @@ SQL-for-Data-Analytics/
 
 ## Learning Roadmap & Progress
 
-| Day    | Topic                                          | Status      |
-| ------ | ---------------------------------------------- | ----------- |
-| Day 1  | SELECT and DISTINCT                            | ✔ Completed |
-| Day 2  | WHERE and Operators                            | ✔ Completed |
-| Day 3  | AND, OR and NOT                                | ✔ Completed |
-| Day 4  | LIKE, IN and BETWEEN                           | ✔ Completed |
-| Day 5  | ORDER BY and LIMIT                             | ✔ Completed |
-| Day 6  | Aggregate Functions                            | ✔ Completed |
-| Day 7  | GROUP BY and HAVING                            | ✔ Completed |
-| Day 8  | INNER, LEFT, RIGHT and CROSS JOIN              | ✔ Completed |
-| Day 9  | SELF JOIN                                      | ✔ Completed |
-| Day 10 | Subqueries, EXISTS and NOT EXISTS              | ✔ Completed |
-| Day 11 | Common Table Expressions (CTEs)                | ✔ Completed |
-| Day 12 | CASE and Conditional Logic                     | Planned     |
-| Day 13 | Window Functions                               | Planned     |
-| Day 14 | Date Functions, NULL Handling, UNION and Views | Planned     |
-| Day 15 | Indexes, Transactions and SQL Revision         | Planned     |
+| Day | Topic | Folder | Status |
+|---|---|---|---|
+| 01 | SELECT and DISTINCT | 01_SQL_Basics | ✔ Completed |
+| 02 | WHERE and Operators | 01_SQL_Basics | ✔ Completed |
+| 03 | AND, OR and NOT | 02_Filtering_and_Sorting | ✔ Completed |
+| 04 | LIKE, IN and BETWEEN | 02_Filtering_and_Sorting | ✔ Completed |
+| 05 | ORDER BY and LIMIT | 02_Filtering_and_Sorting | ✔ Completed |
+| 06 | Aggregate Functions | 03_Aggregation | ✔ Completed |
+| 07 | GROUP BY and HAVING | 03_Aggregation | ✔ Completed |
+| 08 | SQL Joins | 04_Joins | ✔ Completed |
+| 09 | SELF JOIN | 04_Joins | ✔ Completed |
+| 10 | Subqueries, EXISTS and NOT EXISTS | 05_Subqueries_and_CTEs | ✔ Completed |
+| 11 | Common Table Expressions (CTEs) | 05_Subqueries_and_CTEs | ✔ Completed |
+| 12 | CASE and Conditional Logic | 06_Advanced_SQL | ✔ Completed |
+| 13 | Window Functions | 06_Advanced_SQL | Planned |
+| 14 | Date Functions, NULL Handling, UNION and Views | 06_Advanced_SQL | Planned |
+| 15 | Indexes, Transactions and SQL Revision | 06_Advanced_SQL | Planned |
 
 ## Topics Covered
 
-### SQL Basics
-
+### 1. SQL Basics
 - SELECT
 - DISTINCT
 - WHERE
 - Comparison Operators
 
-### Filtering and Sorting
-
+### 2. Filtering and Sorting
 - AND, OR, NOT
 - LIKE and NOT LIKE
 - IN and NOT IN
@@ -98,8 +94,7 @@ SQL-for-Data-Analytics/
 - ORDER BY
 - LIMIT and OFFSET
 
-### Aggregation
-
+### 3. Aggregation
 - COUNT()
 - SUM()
 - AVG()
@@ -108,25 +103,21 @@ SQL-for-Data-Analytics/
 - GROUP BY
 - HAVING
 
-### Joins
-
+### 4. Joins
 - INNER JOIN
 - LEFT JOIN
 - RIGHT JOIN
 - CROSS JOIN
 - SELF JOIN
 
-### Subqueries
-
+### 5. Subqueries
 - Scalar Subqueries
 - Multi-row Subqueries
 - Correlated Subqueries
 - IN and NOT IN
-- EXISTS
-- NOT EXISTS
+- EXISTS and NOT EXISTS
 
-### Common Table Expressions (CTEs)
-
+### 6. Common Table Expressions (CTEs)
 - Basic CTEs
 - CTEs with Aggregate Functions
 - Multiple CTEs
@@ -134,30 +125,39 @@ SQL-for-Data-Analytics/
 - CTEs with JOINs
 - Practical Business Queries using CTEs
 
+### 7. CASE and Conditional Logic
+- Simple CASE Expressions
+- Searched CASE Expressions
+- CASE with Filtering and Sorting
+- Conditional Aggregation
+- CASE with GROUP BY
+- CASE with JOINs
+- Practical Business Classifications
+
 ## Practical Applications
 
-SQL is used to solve practical business problems such as:
+SQL concepts in this repository are practiced through examples related to:
 
-- Employee and department analysis
-- Salary and workforce analysis
-- Customer segmentation
-- Sales and revenue analysis
-- Business performance reporting
-- Data extraction and transformation
-- Identifying missing and unmatched records
-- Simplifying complex analytical queries
+- Employee and Department Analysis
+- Salary and Age Categorization
+- Employee Distribution Analysis
+- Department-wise Performance
+- Conditional Business Reporting
+- Data Filtering and Aggregation
 
 ## Learning Approach
 
-- Practice SQL queries topic by topic.
-- Understand the logic behind every query.
-- Solve practical Data Analytics problems.
-- Improve query-writing and problem-solving skills.
-- Prepare for SQL interviews and coding assessments.
+My learning approach focuses on:
+
+- Understanding concepts with practical examples.
+- Writing and executing SQL queries.
+- Solving business-oriented problems.
+- Improving query logic and problem-solving skills.
+- Preparing for Data Analyst SQL interviews.
 
 ## Goal
 
-To develop strong SQL skills for a **Data Analyst role**, while building a foundation for further learning in Data Science.
+To develop strong SQL skills for Data Analytics, solve real-world business problems, and become confident in SQL technical interviews.
 
 ---
 
