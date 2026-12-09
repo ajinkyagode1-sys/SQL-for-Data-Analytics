@@ -17,6 +17,7 @@ The goal is to develop strong SQL skills for Data Analyst roles and build confid
 - Use subqueries and nested SQL logic to solve business problems.
 - Use CTEs to write readable and structured SQL queries.
 - Apply conditional logic using CASE expressions.
+- Use Window Functions for ranking and analytical calculations.
 - Solve real-world Data Analytics problems.
 - Prepare for SQL interviews and practical assessments.
 
@@ -52,7 +53,8 @@ SQL-for-Data-Analytics/
 │   └── Day_11_COMMON_TABLE_EXPRESSIONS.sql
 │
 ├── 06_Advanced_SQL/
-│   └── Day_12_CASE_and_Conditional_Logic.sql
+│   ├── Day_12_CASE_and_Conditional_Logic.sql
+│   └── Day_13_Window_Functions.sql
 │
 ├── 07_Interview_Practice/
 │
@@ -77,7 +79,7 @@ SQL-for-Data-Analytics/
 | Day 10 | Subqueries, EXISTS and NOT EXISTS              | ✔ Completed |
 | Day 11 | Common Table Expressions (CTEs)                | ✔ Completed |
 | Day 12 | CASE and Conditional Logic                     | ✔ Completed |
-| Day 13 | Window Functions                               | Planned     |
+| Day 13 | Window Functions                               | ✔ Completed |
 | Day 14 | Date Functions, NULL Handling, UNION and Views | Planned     |
 | Day 15 | Indexes, Transactions and SQL Revision         | Planned     |
 
@@ -145,6 +147,19 @@ SQL-for-Data-Analytics/
 - CASE with JOINs
 - Practical Business Classifications
 
+### Window Functions
+
+- ROW_NUMBER()
+- RANK()
+- DENSE_RANK()
+- PARTITION BY
+- LAG() and LEAD()
+- Window Aggregate Functions
+- Running Total and Running Average
+- Department-wise Ranking
+- Top N Employees Analysis
+- Percentage Contribution Analysis
+
 ## Practical Applications
 
 SQL is used to solve practical business problems such as:
@@ -158,6 +173,7 @@ SQL is used to solve practical business problems such as:
 - Identifying missing and unmatched records
 - Simplifying complex analytical queries
 - Conditional data classification and reporting
+- Ranking and comparing business performance
 
 ## Learning Approach
 
