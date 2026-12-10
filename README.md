@@ -18,6 +18,8 @@ The goal is to develop strong SQL skills for Data Analyst roles and build confid
 - Use CTEs to write readable and structured SQL queries.
 - Apply conditional logic using CASE expressions.
 - Use Window Functions for ranking and analytical calculations.
+- Work with dates and handle missing values using SQL.
+- Combine query results and create reusable Views.
 - Solve real-world Data Analytics problems.
 - Prepare for SQL interviews and practical assessments.
 
@@ -28,7 +30,7 @@ The goal is to develop strong SQL skills for Data Analyst roles and build confid
 - GitHub
 
 ## Repository Structure
-```text
+```text id="d14repo"
 SQL-for-Data-Analytics/
 │
 ├── 01_SQL_Basics/
@@ -54,7 +56,8 @@ SQL-for-Data-Analytics/
 │
 ├── 06_Advanced_SQL/
 │   ├── Day_12_CASE_and_Conditional_Logic.sql
-│   └── Day_13_Window_Functions.sql
+│   ├── Day_13_Window_Functions.sql
+│   └── Day_14_Date_Functions_NULL_UNION_and_Views.sql
 │
 ├── 07_Interview_Practice/
 │
@@ -80,7 +83,7 @@ SQL-for-Data-Analytics/
 | Day 11 | Common Table Expressions (CTEs)                | ✔ Completed |
 | Day 12 | CASE and Conditional Logic                     | ✔ Completed |
 | Day 13 | Window Functions                               | ✔ Completed |
-| Day 14 | Date Functions, NULL Handling, UNION and Views | Planned     |
+| Day 14 | Date Functions, NULL Handling, UNION and Views | ✔ Completed |
 | Day 15 | Indexes, Transactions and SQL Revision         | Planned     |
 
 ## Topics Covered
@@ -160,6 +163,40 @@ SQL-for-Data-Analytics/
 - Top N Employees Analysis
 - Percentage Contribution Analysis
 
+### Date Functions
+
+- CURRENT_DATE()
+- NOW()
+- YEAR(), MONTH() and DAY()
+- MONTHNAME() and DAYNAME()
+- DATEDIFF()
+- TIMESTAMPDIFF()
+- DATE_ADD()
+- DATE_FORMAT()
+
+### NULL Handling
+
+- IS NULL
+- IS NOT NULL
+- COALESCE()
+- IFNULL()
+- COUNT() with NULL Values
+
+### UNION and UNION ALL
+
+- Combining Results Using UNION
+- Combining Results Using UNION ALL
+- Understanding Duplicate Handling
+
+### Views
+
+- Creating Views
+- CREATE OR REPLACE VIEW
+- Retrieving Data from Views
+- Using Views with Filtering
+- SHOW FULL TABLES
+- DROP VIEW
+
 ## Practical Applications
 
 SQL is used to solve practical business problems such as:
@@ -174,6 +211,9 @@ SQL is used to solve practical business problems such as:
 - Simplifying complex analytical queries
 - Conditional data classification and reporting
 - Ranking and comparing business performance
+- Date-based business analysis
+- Handling missing data
+- Creating reusable analytical queries
 
 ## Learning Approach
 
