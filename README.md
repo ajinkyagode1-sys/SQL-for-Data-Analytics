@@ -20,6 +20,8 @@ The goal is to develop strong SQL skills for Data Analyst roles and build confid
 - Use Window Functions for ranking and analytical calculations.
 - Work with dates and handle missing values using SQL.
 - Combine query results and create reusable Views.
+- Understand Indexes and improve query performance.
+- Manage database changes using Transactions.
 - Solve real-world Data Analytics problems.
 - Prepare for SQL interviews and practical assessments.
 
@@ -30,7 +32,7 @@ The goal is to develop strong SQL skills for Data Analyst roles and build confid
 - GitHub
 
 ## Repository Structure
-```text id="d14repo"
+```text
 SQL-for-Data-Analytics/
 │
 ├── 01_SQL_Basics/
@@ -57,7 +59,8 @@ SQL-for-Data-Analytics/
 ├── 06_Advanced_SQL/
 │   ├── Day_12_CASE_and_Conditional_Logic.sql
 │   ├── Day_13_Window_Functions.sql
-│   └── Day_14_Date_Functions_NULL_UNION_and_Views.sql
+│   ├── Day_14_Date_Functions_NULL_UNION_and_Views.sql
+│   └── Day_15_Indexes_Transactions_and_SQL_Revision.sql
 │
 ├── 07_Interview_Practice/
 │
@@ -84,7 +87,7 @@ SQL-for-Data-Analytics/
 | Day 12 | CASE and Conditional Logic                     | ✔ Completed |
 | Day 13 | Window Functions                               | ✔ Completed |
 | Day 14 | Date Functions, NULL Handling, UNION and Views | ✔ Completed |
-| Day 15 | Indexes, Transactions and SQL Revision         | Planned     |
+| Day 15 | Indexes, Transactions and SQL Revision         | ✔ Completed |
 
 ## Topics Covered
 
@@ -197,6 +200,35 @@ SQL-for-Data-Analytics/
 - SHOW FULL TABLES
 - DROP VIEW
 
+### Indexes
+
+- Creating Indexes
+- Single-Column Indexes
+- Composite Indexes
+- SHOW INDEX
+- EXPLAIN
+- Understanding Query Execution Plans
+- Dropping Indexes
+
+### Transactions
+
+- START TRANSACTION
+- COMMIT
+- ROLLBACK
+- SAVEPOINT
+- ROLLBACK TO SAVEPOINT
+- ACID Properties
+
+### SQL Revision
+
+- Combining JOINs and Aggregations
+- Subqueries and CTEs
+- Conditional Aggregation using CASE
+- Window Functions for Ranking
+- Date-based Filtering
+- Identifying Missing Records using NOT EXISTS
+- Practical Business Analysis Queries
+
 ## Practical Applications
 
 SQL is used to solve practical business problems such as:
@@ -214,6 +246,8 @@ SQL is used to solve practical business problems such as:
 - Date-based business analysis
 - Handling missing data
 - Creating reusable analytical queries
+- Improving query performance
+- Managing database transactions
 
 ## Learning Approach
 
