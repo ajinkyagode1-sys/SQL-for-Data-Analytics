@@ -64,9 +64,6 @@ SQL-for-Data-Analytics/
 │   ├── Day_15_Indexes_Transactions_and_SQL_Revision.sql
 │   └── Day_16_SQL_Add_On_String_Functions_and_Advanced_Windows.sql
 │
-├── 07_Interview_Practice/
-│
-├── 08_Real_World_Problems/
 │
 └── README.md
 ```
