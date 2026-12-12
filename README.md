@@ -19,6 +19,7 @@ The goal is to develop strong SQL skills for Data Analyst roles and build confid
 - Apply conditional logic using CASE expressions.
 - Use Window Functions for ranking and analytical calculations.
 - Work with dates and handle missing values using SQL.
+- Use String Functions for text manipulation and data cleaning.
 - Combine query results and create reusable Views.
 - Understand Indexes and improve query performance.
 - Manage database changes using Transactions.
@@ -60,7 +61,8 @@ SQL-for-Data-Analytics/
 │   ├── Day_12_CASE_and_Conditional_Logic.sql
 │   ├── Day_13_Window_Functions.sql
 │   ├── Day_14_Date_Functions_NULL_UNION_and_Views.sql
-│   └── Day_15_Indexes_Transactions_and_SQL_Revision.sql
+│   ├── Day_15_Indexes_Transactions_and_SQL_Revision.sql
+│   └── Day_16_SQL_Add_On_String_Functions_and_Advanced_Windows.sql
 │
 ├── 07_Interview_Practice/
 │
@@ -88,6 +90,7 @@ SQL-for-Data-Analytics/
 | Day 13 | Window Functions                               | ✔ Completed |
 | Day 14 | Date Functions, NULL Handling, UNION and Views | ✔ Completed |
 | Day 15 | Indexes, Transactions and SQL Revision         | ✔ Completed |
+| Day 16 | String Functions and Advanced SQL Add-ons     | ✔ Completed |
 
 ## Topics Covered
 
@@ -124,6 +127,7 @@ SQL-for-Data-Analytics/
 - RIGHT JOIN
 - CROSS JOIN
 - SELF JOIN
+- FULL OUTER JOIN workaround using LEFT JOIN, UNION ALL and unmatched records
 
 ### Subqueries
 
@@ -160,8 +164,11 @@ SQL-for-Data-Analytics/
 - DENSE_RANK()
 - PARTITION BY
 - LAG() and LEAD()
+- FIRST_VALUE() and LAST_VALUE()
 - Window Aggregate Functions
 - Running Total and Running Average
+- Moving Average
+- Window Frames
 - Department-wise Ranking
 - Top N Employees Analysis
 - Percentage Contribution Analysis
@@ -169,13 +176,25 @@ SQL-for-Data-Analytics/
 ### Date Functions
 
 - CURRENT_DATE()
+- CURDATE()
 - NOW()
 - YEAR(), MONTH() and DAY()
 - MONTHNAME() and DAYNAME()
 - DATEDIFF()
 - TIMESTAMPDIFF()
 - DATE_ADD()
+- DATE_SUB()
 - DATE_FORMAT()
+
+### String Functions
+
+- UPPER() and LOWER()
+- LENGTH() and CHAR_LENGTH()
+- CONCAT()
+- TRIM()
+- LEFT() and RIGHT()
+- SUBSTRING()
+- REPLACE()
 
 ### NULL Handling
 
@@ -245,6 +264,7 @@ SQL is used to solve practical business problems such as:
 - Ranking and comparing business performance
 - Date-based business analysis
 - Handling missing data
+- Text manipulation and data cleaning
 - Creating reusable analytical queries
 - Improving query performance
 - Managing database transactions
@@ -263,4 +283,4 @@ To develop strong SQL skills for a **Data Analyst role**, while building a found
 
 ---
 
-**Learning in Progress | MySQL | Data Analytics**
+**SQL Learning Completed | MySQL | Data Analytics**
